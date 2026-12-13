@@ -1,0 +1,720 @@
+{
+  "width": 13.33333333,
+  "height": 7.5,
+  "font": "Microsoft YaHei",
+  "title": "分拣流程实验 · 模拟数据",
+  "styles": {
+    "kicker": {
+      "fontSize": 12,
+      "bold": true,
+      "color": "007969",
+      "charSpacing": 1
+    },
+    "title": {
+      "fontSize": 31,
+      "bold": true,
+      "color": "122D3D"
+    },
+    "subtitle": {
+      "fontSize": 15,
+      "color": "455F70"
+    },
+    "foot": {
+      "fontSize": 11,
+      "color": "455F70"
+    },
+    "label": {
+      "fontSize": 17,
+      "bold": true,
+      "color": "122D3D"
+    }
+  },
+  "slides": [
+    {
+      "background": "FAFCFC",
+      "objects": [
+        {
+          "type": "text",
+          "name": "section",
+          "text": "OPERATIONS    /    仓配实验",
+          "style": "kicker",
+          "options": {
+            "x": 0.68,
+            "y": 0.32,
+            "w": 7,
+            "h": 0.34
+          }
+        },
+        {
+          "type": "text",
+          "name": "number",
+          "text": "01    /    02",
+          "style": "kicker",
+          "options": {
+            "x": 10.6,
+            "y": 0.32,
+            "w": 2,
+            "h": 0.34,
+            "align": "right"
+          }
+        },
+        {
+          "type": "shape",
+          "name": "rule",
+          "geometry": "line",
+          "options": {
+            "x": 0.68,
+            "y": 0.83,
+            "w": 11.92,
+            "h": 0,
+            "fill": {
+              "color": "D5E1E5"
+            },
+            "line": {
+              "color": "D5E1E5",
+              "width": 1
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "title",
+          "text": "每批分拣用时从 48 分钟降至 30 分钟",
+          "style": "title",
+          "options": {
+            "x": 0.65,
+            "y": 1.08,
+            "w": 12,
+            "h": 0.7
+          }
+        },
+        {
+          "type": "text",
+          "name": "subtitle",
+          "text": "模拟同一批次的 120 件订单，对比三种分拣方案。",
+          "style": "subtitle",
+          "options": {
+            "x": 0.68,
+            "y": 1.92,
+            "w": 12,
+            "h": 0.43
+          }
+        },
+        {
+          "type": "shape",
+          "name": "rule-bottom",
+          "geometry": "line",
+          "options": {
+            "x": 0.68,
+            "y": 6.7,
+            "w": 11.92,
+            "h": 0,
+            "fill": {
+              "color": "D5E1E5"
+            },
+            "line": {
+              "color": "D5E1E5",
+              "width": 1
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "source",
+          "text": "示例数据，仅用于演示图片复刻与对象编辑。",
+          "style": "foot",
+          "options": {
+            "x": 0.68,
+            "y": 6.85,
+            "w": 9,
+            "h": 0.34
+          }
+        },
+        {
+          "type": "text",
+          "name": "credit",
+          "text": "Image to Editable PPT",
+          "style": "foot",
+          "options": {
+            "x": 9.35,
+            "y": 6.85,
+            "w": 3.25,
+            "h": 0.34,
+            "align": "right"
+          }
+        },
+        {
+          "type": "chart",
+          "name": "分拣用时",
+          "chartType": "bar",
+          "dataReliable": true,
+          "data": [
+            {
+              "name": "分钟",
+              "labels": [
+                "逐单拣选",
+                "按区拣选",
+                "按区合单"
+              ],
+              "values": [
+                48,
+                39,
+                30
+              ]
+            }
+          ],
+          "options": {
+            "x": 0.55,
+            "y": 2.69,
+            "w": 6.72,
+            "h": 3.57,
+            "barDir": "col",
+            "barGrouping": "clustered",
+            "catAxisLabelFontFace": "Microsoft YaHei",
+            "catAxisLabelFontSize": 13,
+            "catAxisLabelColor": "122D3D",
+            "valAxisLabelFontSize": 11,
+            "valAxisLabelColor": "455F70",
+            "valAxisMinVal": 0,
+            "valAxisMaxVal": 60,
+            "valAxisMajorUnit": 15,
+            "showValue": true,
+            "dataLabelPosition": "outEnd",
+            "dataLabelFormatCode": "0",
+            "dataLabelColor": "122D3D",
+            "dataLabelFormatBold": true,
+            "dataLabelFormatFontSize": 14,
+            "chartColors": [
+              "AAC3CC",
+              "6494A3",
+              "007969"
+            ],
+            "varyColors": true,
+            "showLegend": false,
+            "showTitle": false,
+            "showCatName": false,
+            "valGridLine": {
+              "color": "D5E1E5",
+              "size": 0.7
+            },
+            "catAxisLineColor": "D5E1E5",
+            "valAxisLineShow": false
+          }
+        },
+        {
+          "type": "text",
+          "name": "unit",
+          "text": "每批用时（分钟）",
+          "style": "label",
+          "options": {
+            "x": 7.75,
+            "y": 2.78,
+            "w": 4.85,
+            "h": 0.45
+          }
+        },
+        {
+          "type": "table",
+          "name": "耗时对比",
+          "rows": [
+            [
+              {
+                "text": "分拣方案",
+                "options": {
+                  "fill": {
+                    "color": "122D3D"
+                  },
+                  "bold": true,
+                  "color": "FFFFFF",
+                  "align": "left"
+                }
+              },
+              {
+                "text": "用时",
+                "options": {
+                  "fill": {
+                    "color": "122D3D"
+                  },
+                  "bold": true,
+                  "color": "FFFFFF",
+                  "align": "center"
+                }
+              },
+              {
+                "text": "节省时间",
+                "options": {
+                  "fill": {
+                    "color": "122D3D"
+                  },
+                  "bold": true,
+                  "color": "FFFFFF",
+                  "align": "center"
+                }
+              }
+            ],
+            [
+              {
+                "text": "逐单拣选",
+                "options": {
+                  "fill": {
+                    "color": "FFFFFF"
+                  },
+                  "bold": false,
+                  "color": "122D3D",
+                  "align": "left"
+                }
+              },
+              {
+                "text": "48",
+                "options": {
+                  "fill": {
+                    "color": "FFFFFF"
+                  },
+                  "bold": false,
+                  "color": "122D3D",
+                  "align": "center"
+                }
+              },
+              {
+                "text": "—",
+                "options": {
+                  "fill": {
+                    "color": "FFFFFF"
+                  },
+                  "bold": false,
+                  "color": "122D3D",
+                  "align": "center"
+                }
+              }
+            ],
+            [
+              {
+                "text": "按区拣选",
+                "options": {
+                  "fill": {
+                    "color": "FFFFFF"
+                  },
+                  "bold": false,
+                  "color": "122D3D",
+                  "align": "left"
+                }
+              },
+              {
+                "text": "39",
+                "options": {
+                  "fill": {
+                    "color": "FFFFFF"
+                  },
+                  "bold": false,
+                  "color": "122D3D",
+                  "align": "center"
+                }
+              },
+              {
+                "text": "9",
+                "options": {
+                  "fill": {
+                    "color": "FFFFFF"
+                  },
+                  "bold": false,
+                  "color": "122D3D",
+                  "align": "center"
+                }
+              }
+            ],
+            [
+              {
+                "text": "按区合单",
+                "options": {
+                  "fill": {
+                    "color": "DBF5EC"
+                  },
+                  "bold": true,
+                  "color": "007969",
+                  "align": "left"
+                }
+              },
+              {
+                "text": "30",
+                "options": {
+                  "fill": {
+                    "color": "DBF5EC"
+                  },
+                  "bold": true,
+                  "color": "007969",
+                  "align": "center"
+                }
+              },
+              {
+                "text": "18",
+                "options": {
+                  "fill": {
+                    "color": "DBF5EC"
+                  },
+                  "bold": true,
+                  "color": "007969",
+                  "align": "center"
+                }
+              }
+            ]
+          ],
+          "options": {
+            "x": 7.75,
+            "y": 3.52,
+            "w": 4.85,
+            "h": 2.52,
+            "rowH": 0.63,
+            "colW": [
+              2,
+              1.15,
+              1.7
+            ],
+            "fontSize": 14,
+            "margin": [
+              0.05,
+              0.15,
+              0.05,
+              0.15
+            ],
+            "valign": "middle",
+            "border": {
+              "type": "solid",
+              "pt": 0.7,
+              "color": "D5E1E5"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "background": "FAFCFC",
+      "objects": [
+        {
+          "type": "text",
+          "name": "section",
+          "text": "OPERATIONS    /    仓配实验",
+          "style": "kicker",
+          "options": {
+            "x": 0.68,
+            "y": 0.32,
+            "w": 7,
+            "h": 0.34
+          }
+        },
+        {
+          "type": "text",
+          "name": "number",
+          "text": "02    /    02",
+          "style": "kicker",
+          "options": {
+            "x": 10.6,
+            "y": 0.32,
+            "w": 2,
+            "h": 0.34,
+            "align": "right"
+          }
+        },
+        {
+          "type": "shape",
+          "name": "rule",
+          "geometry": "line",
+          "options": {
+            "x": 0.68,
+            "y": 0.83,
+            "w": 11.92,
+            "h": 0,
+            "fill": {
+              "color": "D5E1E5"
+            },
+            "line": {
+              "color": "D5E1E5",
+              "width": 1
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "title",
+          "text": "合并同区订单，减少重复走动",
+          "style": "title",
+          "options": {
+            "x": 0.65,
+            "y": 1.08,
+            "w": 12,
+            "h": 0.7
+          }
+        },
+        {
+          "type": "text",
+          "name": "subtitle",
+          "text": "从订单进入仓库到出库复核，每个环节都保留独立的文字与图形。",
+          "style": "subtitle",
+          "options": {
+            "x": 0.68,
+            "y": 1.92,
+            "w": 12,
+            "h": 0.43
+          }
+        },
+        {
+          "type": "shape",
+          "name": "rule-bottom",
+          "geometry": "line",
+          "options": {
+            "x": 0.68,
+            "y": 6.7,
+            "w": 11.92,
+            "h": 0,
+            "fill": {
+              "color": "D5E1E5"
+            },
+            "line": {
+              "color": "D5E1E5",
+              "width": 1
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "source",
+          "text": "示例数据，仅用于演示图片复刻与对象编辑。",
+          "style": "foot",
+          "options": {
+            "x": 0.68,
+            "y": 6.85,
+            "w": 9,
+            "h": 0.34
+          }
+        },
+        {
+          "type": "text",
+          "name": "credit",
+          "text": "Image to Editable PPT",
+          "style": "foot",
+          "options": {
+            "x": 9.35,
+            "y": 6.85,
+            "w": 3.25,
+            "h": 0.34,
+            "align": "right"
+          }
+        },
+        {
+          "type": "shape",
+          "name": "node-0",
+          "geometry": "rect",
+          "options": {
+            "x": 0.68,
+            "y": 2.98,
+            "w": 3.44,
+            "h": 2.65,
+            "fill": {
+              "color": "122D3D"
+            },
+            "line": {
+              "transparency": 100
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "id-0",
+          "text": "01",
+          "style": "kicker",
+          "options": {
+            "x": 0.98,
+            "y": 3.25,
+            "w": 2.5,
+            "h": 0.4,
+            "fontSize": 16,
+            "color": "BCF3DA"
+          }
+        },
+        {
+          "type": "text",
+          "name": "step-0",
+          "text": "按区拆单",
+          "style": "label",
+          "options": {
+            "x": 0.98,
+            "y": 3.92,
+            "w": 2.95,
+            "h": 0.58,
+            "fontSize": 23,
+            "color": "FFFFFF"
+          }
+        },
+        {
+          "type": "text",
+          "name": "detail-0",
+          "text": "将订单分配到库区",
+          "style": "subtitle",
+          "options": {
+            "x": 0.98,
+            "y": 4.68,
+            "w": 2.97,
+            "h": 0.47,
+            "fontSize": 14,
+            "color": "FFFFFF"
+          }
+        },
+        {
+          "type": "shape",
+          "name": "arrow-0",
+          "geometry": "line",
+          "options": {
+            "x": 4.2,
+            "y": 4.32,
+            "w": 0.61,
+            "h": 0,
+            "fill": {
+              "color": "007969"
+            },
+            "line": {
+              "color": "007969",
+              "width": 2.3,
+              "endArrowType": "triangle"
+            }
+          }
+        },
+        {
+          "type": "shape",
+          "name": "node-1",
+          "geometry": "rect",
+          "options": {
+            "x": 4.92,
+            "y": 2.98,
+            "w": 3.44,
+            "h": 2.65,
+            "fill": {
+              "color": "007969"
+            },
+            "line": {
+              "transparency": 100
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "id-1",
+          "text": "02",
+          "style": "kicker",
+          "options": {
+            "x": 5.22,
+            "y": 3.25,
+            "w": 2.5,
+            "h": 0.4,
+            "fontSize": 16,
+            "color": "BCF3DA"
+          }
+        },
+        {
+          "type": "text",
+          "name": "step-1",
+          "text": "合并拣选",
+          "style": "label",
+          "options": {
+            "x": 5.22,
+            "y": 3.92,
+            "w": 2.95,
+            "h": 0.58,
+            "fontSize": 23,
+            "color": "FFFFFF"
+          }
+        },
+        {
+          "type": "text",
+          "name": "detail-1",
+          "text": "一次取齐同区商品",
+          "style": "subtitle",
+          "options": {
+            "x": 5.22,
+            "y": 4.68,
+            "w": 2.97,
+            "h": 0.47,
+            "fontSize": 14,
+            "color": "FFFFFF"
+          }
+        },
+        {
+          "type": "shape",
+          "name": "arrow-1",
+          "geometry": "line",
+          "options": {
+            "x": 8.44,
+            "y": 4.32,
+            "w": 0.61,
+            "h": 0,
+            "fill": {
+              "color": "007969"
+            },
+            "line": {
+              "color": "007969",
+              "width": 2.3,
+              "endArrowType": "triangle"
+            }
+          }
+        },
+        {
+          "type": "shape",
+          "name": "node-2",
+          "geometry": "rect",
+          "options": {
+            "x": 9.16,
+            "y": 2.98,
+            "w": 3.44,
+            "h": 2.65,
+            "fill": {
+              "color": "122D3D"
+            },
+            "line": {
+              "transparency": 100
+            }
+          }
+        },
+        {
+          "type": "text",
+          "name": "id-2",
+          "text": "03",
+          "style": "kicker",
+          "options": {
+            "x": 9.46,
+            "y": 3.25,
+            "w": 2.5,
+            "h": 0.4,
+            "fontSize": 16,
+            "color": "BCF3DA"
+          }
+        },
+        {
+          "type": "text",
+          "name": "step-2",
+          "text": "分单复核",
+          "style": "label",
+          "options": {
+            "x": 9.46,
+            "y": 3.92,
+            "w": 2.95,
+            "h": 0.58,
+            "fontSize": 23,
+            "color": "FFFFFF"
+          }
+        },
+        {
+          "type": "text",
+          "name": "detail-2",
+          "text": "按订单核对数量",
+          "style": "subtitle",
+          "options": {
+            "x": 9.46,
+            "y": 4.68,
+            "w": 2.97,
+            "h": 0.47,
+            "fontSize": 14,
+            "color": "FFFFFF"
+          }
+        }
+      ]
+    }
+  ]
+}

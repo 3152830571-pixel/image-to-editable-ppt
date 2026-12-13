@@ -1,0 +1,14 @@
+{
+  "name": "image-to-editable-ppt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rebuild reference images as editable PowerPoint slides with Codex",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "image-size": "1.2.1",
+    "jszip": "3.10.2",
+    "pptxgenjs": "4.0.1"
+  }
+}

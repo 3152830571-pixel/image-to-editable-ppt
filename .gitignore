@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.env*
+*.log
+.DS_Store
+Thumbs.db
+inputs/
+templates/
+outputs/
+.tools/
+*.pptx
+*.pptm
+*.docx
+~$*
+!examples/demo.pptx

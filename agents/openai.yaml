@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片转可编辑 PPT"
+  short_description: "复刻图片或迁移参考母版，重建原生文字、图形与表格并逐页核验"
+  default_prompt: "使用 $image-to-editable-ppt 将这些图片逐页复刻为可编辑的 PPTX，渲染并核对文字与版式。"
